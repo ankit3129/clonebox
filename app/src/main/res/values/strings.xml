@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CloneBox</string>
+    <string name="profile_name">CloneBox</string>
+    <string name="wordmark">clonebox</string>
+
+    <string name="eyebrow_work">WORK PROFILE</string>
+    <string name="eyebrow_personal">PRIVATE WORK PROFILE</string>
+    <string name="status_setup">SETUP</string>
+    <string name="status_on">ON</string>
+    <string name="status_work">WORK</string>
+    <string name="status_off">OFF</string>
+    <string name="headline">Two of any app.</string>
+    <string name="blurb">A second copy with its own login and its own data. It lives in Android\'s work profile — no root, no ads, nothing to subscribe to.</string>
+
+    <string name="setup_title">Turn on cloning</string>
+    <string name="setup_body">Android creates a private work profile and shows its own confirmation. Your personal apps and data stay exactly where they are.</string>
+    <string name="setup_button">Set up cloning</string>
+    <string name="setup_note">About 30 seconds. One work profile per phone.</string>
+    <string name="setup_extra_foreign">This phone already has a work profile, and Android allows only one at a time.\n\nTo remove it: open Settings, search for “work profile”, and choose Remove work profile. On Samsung it is under Settings → Accounts and backup → Manage accounts. On some phones the existing profile is a Private space or another cloner’s profile instead.\n\nRemoving it deletes the apps and data inside that profile, so make sure you do not need them. Then come back and tap Set up again.</string>
+    <string name="setup_extra_unavailable">Android says a work profile cannot be created right now. Remove any existing work profile, then try again. If this phone is managed by an employer, cloning is not possible on it.</string>
+    <string name="open_settings">Open settings</string>
+
+    <string name="ready_title">Cloning is on</string>
+    <string name="ready_body">Pick an app below and tap Clone. A separate copy is installed into the work profile and gets its own login.</string>
+    <string name="open_clones">Open my clones</string>
+    <string name="open_clones_hint">Or open CloneBox from the Work tab of your launcher.</string>
+
+    <string name="section_apps">Apps on this phone</string>
+    <string name="section_clones">Cloned here</string>
+    <string name="search_hint">Search apps</string>
+    <string name="search_clones">Search clones</string>
+    <string name="no_matches">No apps match that search.</string>
+    <string name="action_clone">Clone</string>
+    <string name="action_open">Open</string>
+    <string name="action_remove">Remove</string>
+    <string name="cloned_tag">In profile</string>
+
+    <string name="profile_headline">Your clones.</string>
+    <string name="profile_blurb">This CloneBox lives in the work profile. Apps here are fully separate from your personal ones — different data, different login.</string>
+    <string name="profile_add_hint">To add a clone, open CloneBox from your personal apps and tap Clone on any app.</string>
+    <string name="profile_empty">Nothing cloned yet. Open the personal copy of CloneBox to add an app.</string>
+    <string name="sub_clone">Separate data · separate login</string>
+    <string name="remove_profile">Remove work profile</string>
+    <string name="remove_profile_body">This deletes the work profile and every clone and login inside it. Your personal apps are not touched.</string>
+    <string name="remove_profile_confirm">Remove profile</string>
+    <string name="remove_clone_body">This deletes the copy and everything in it. Your personal app is not touched.</string>
+    <string name="remove_work_failed">Couldn\'t remove the work profile</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+
+    <string name="not_supported_title">Not available on this phone</string>
+    <string name="not_supported_body">This device does not support managed profiles, so genuinely separate app instances aren\'t possible. Some Go-edition and budget phones ship without the feature.</string>
+    <string name="foreign_profile_title">Another work profile is in charge</string>
+    <string name="foreign_profile_body">Android allows one work profile at a time, and this phone already has one CloneBox didn\'t create — usually from an employer, a dual-app feature, or another cloning app.</string>
+    <string name="finishing_title">Finishing up</string>
+    <string name="finishing_body">Android created the work profile and is installing CloneBox into it. That can take a few seconds. Refresh when you are ready. If it never clears, remove the work profile in Settings and set up again.</string>
+    <string name="refresh">Refresh</string>
+    <string name="provisioning_failed">Setup didn\'t finish</string>
+    <string name="provisioning_failed_body">Android closed setup without creating a profile. If this phone already has a work profile, remove it first: Settings → Passwords &amp; accounts → Work profile → Remove work profile. Then try again.</string>
+    <string name="provisioning_cancelled">Setup cancelled</string>
+    <string name="clone_unavailable">Couldn\'t reach the work profile. Open CloneBox from the Work tab and check setup.</string>
+    <string name="setup_needed">Set up cloning first — tap Set up above.</string>
+    <string name="no_apps">No launchable apps found.</string>
+    <string name="cannot_open">Couldn\'t open it here. Use its Work icon in your launcher.</string>
+    <string name="clone_starting">Opening the work profile…</string>
+
+    <string name="installing_title">Cloning %1$s</string>
+    <string name="installing_body">Copying the app into the work profile. Android will ask you to confirm the install.</string>
+    <string name="install_waiting">Waiting for your confirmation…</string>
+    <string name="install_success_title">%1$s is cloned</string>
+    <string name="install_success_body">It\'s a separate copy with its own login. Look for the briefcase badge in your launcher.</string>
+    <string name="open_now">Open it</string>
+    <string name="install_failed_title">The install didn\'t finish</string>
+    <string name="install_failed_body">Android refused the install. Some apps and some phone makers block cloning. You can retry, or open the Play Store from the work profile and install the app there.</string>
+    <string name="retry">Try again</string>
+    <string name="close">Close</string>
+
+    <string name="allow_title">One permission first</string>
+    <string name="allow_body">Android needs to allow CloneBox in the work profile to hand apps to the installer. Allow it, then come back — cloning picks up where it left off.</string>
+    <string name="allow_button">Allow installs</string>
+    <string name="unknown_app">This app</string>
+    <string name="install_note">Installed from the APK already on this phone. Nothing is uploaded — CloneBox has no internet permission.</string>
+    <string name="remove_failed">Couldn\'t remove it</string>
+    <string name="profile_removed">Work profile removed</string>
+    <string name="count_apps">%1$d apps</string>
+</resources>

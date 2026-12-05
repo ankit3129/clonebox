@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+      CloneBox asks for no device-wide policies. It is a device admin only so
+      that it can own the private work profile it creates.
+    -->
+    <uses-policies />
+</device-admin>

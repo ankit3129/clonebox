@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#F5F1E8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#EFEADF</color>
+    <color name="ink">#171610</color>
+    <color name="muted">#6C675B</color>
+    <color name="line">#E1DCCE</color>
+    <color name="accent">#0E6650</color>
+    <color name="accent_deep">#0A4B3B</color>
+    <color name="accent_soft">#DCEBE3</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="warn">#9A5410</color>
+    <color name="warn_soft">#F4E6D6</color>
+    <color name="danger">#A92B22</color>
+    <color name="danger_soft">#F6E0DD</color>
+    <color name="shadow">#1A1710</color>
+</resources>

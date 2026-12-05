@@ -1,0 +1,15 @@
+# Build output and local signing key
+build/
+.keystore/
+*.jks
+*.keystore
+
+# IDE / Gradle leftovers
+.gradle/
+.idea/
+local.properties
+
+# Screenshots and local test artifacts
+*.png
+Thumbs.db
+.DS_Store
