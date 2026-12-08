@@ -6,6 +6,8 @@ running side by side with the original.
 
 No root. No ads. No subscriptions. No internet permission.
 
+**[Download CloneBox 1.0.0 APK](https://github.com/ankit3129/clonebox/releases/download/v1.0.0/CloneBox-1.0.0.apk)** · Android 9+
+
 CloneBox uses Android's own **managed profile** (the "work profile" mechanism)
 to do the separation. That is the same no-root technique behind Shelter and
 Island, and the same one that gives corporate phones their Work copies of apps.
